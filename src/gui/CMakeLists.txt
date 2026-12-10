@@ -37,11 +37,9 @@ target_link_libraries(ksudoku_gui
     ksudoku_logic
     KDEGames6
     KF6::Archive
-    KF6::Crash
     KF6::GuiAddons
     KF6::I18n
     KF6::KIOCore
-    KF6::JobWidgets
     KF6::WidgetsAddons
     KF6::XmlGui
     Qt6::Core
