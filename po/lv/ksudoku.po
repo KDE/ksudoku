@@ -5,13 +5,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2009, 2010, 2012.
 # Maris Nartiss <maris.kde@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksudoku\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-23 00:59+0000\n"
-"PO-Revision-Date: 2026-11-30 15:10+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -56,7 +57,7 @@ msgstr ""
 "tās pašreizējā stāvoklī?\n"
 "\n"
 "Padoms: grūtības līmeni varat mēģināt palielināt, spiežot „Labi“ pogu, tad "
-"izvēloties „Spēle“ —> „Jauna“, pēc tam mainot simetrijas iestatījumu uz „Bez "
+"izvēloties „Spēle“ → „Jauna“, pēc tam mainot simetrijas iestatījumu uz „Bez "
 "simetrijas“ vai izvēloties zemu simetrijas tipu, bet pēc tam spiežot uz "
 "„Ģenerēt mīklu“."
 
@@ -144,7 +145,7 @@ msgstr ""
 #, kde-format
 msgid "Highlight in red any cells whose values break the Sudoku rules."
 msgstr ""
-"Laukus, kuru vērtība neatbilst sudoku noteikumiem, iekrāsot sarkanā krāsā."
+"Šūnas, kuru vērtība neatbilst sudoku noteikumiem, izcelt sarkanā krāsā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowErrors)
 #: src/gui/configgame.ui:75
@@ -157,7 +158,7 @@ msgstr "Rādīt kļūdas"
 #: src/gui/configgame.ui:82 src/gui/configgame.ui:85
 #, kde-format
 msgid "Highlight the planes (blocks) that contain the selected cell."
-msgstr "Izcelt plaknes (apgabalus), kuri satur izvēlēto šūnu."
+msgstr "Izcelt plaknes (apgabalus), kas satur izvēlēto šūnu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowHighlights3D)
 #: src/gui/configgame.ui:88
@@ -201,7 +202,7 @@ msgstr "Kopējais 3-D šūnu izmērs"
 #: src/gui/configgame.ui:313 src/gui/configgame.ui:316
 #, no-c-format, kde-format
 msgid "Shrink or expand a cell by up to 30% when it is selected."
-msgstr "Samazināt vai palielināt šūnu par līdz 30%, kad tā ir izvēlēta."
+msgstr "Samazināt vai palielināt šūnu līdz pat 30%, kad tā ir izvēlēta."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/gui/configgame.ui:319
@@ -217,7 +218,7 @@ msgstr "Atlasītās 3-D šūnas izmērs"
 #: src/gui/configgame.ui:376 src/gui/configgame.ui:379
 #, no-c-format, kde-format
 msgid "Shrink or expand cells by up to 30% when they are highlighted."
-msgstr "Samazināt vai palielināt šūnas par līdz 30%, kad tās ir izceltas."
+msgstr "Samazināt vai palielināt šūnas līdz pat 30%, kad tās ir izceltas."
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: src/gui/configgame.ui:382
@@ -233,7 +234,7 @@ msgid ""
 "Shrink cells by up to 60% if they are not in an NxNxN cube that contains the "
 "selected cell."
 msgstr ""
-"Samazināt šūnas par līdz 60%, kad tās neatrodas N✕N✕N kubā, kas satur "
+"Samazināt šūnas līdz pat 60%, kad tās neatrodas N✕N✕N kubā, kas satur "
 "izvēlēto šūnu."
 
 #. i18n: ectx: property (whatsThis), widget (QSlider, kcfg_OuterCellSize3D)
@@ -246,7 +247,7 @@ msgid ""
 "Shrink cells by up to 60% if they are not in an NxNxN cube that contains the "
 "selected cell. This is useful if a 3-D puzzle has more than one cube."
 msgstr ""
-"Samazināt šūnas par maks. 60%, kad tās neatrodas N✕N✕N kubā, kas satur "
+"Samazināt šūnas līdz pat 60%, kad tās neatrodas N✕N✕N kubā, kas satur "
 "izvēlēto šūnu. Tas ir noderīgi, ja 3-D mīklā atrodas vairāk nekā viens kubs."
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
@@ -286,30 +287,31 @@ msgid ""
 "\n"
 "Enable \"Show errors\" in the settings to highlight them."
 msgstr ""
-"Diemžēl tavs atrisinājums satur kļūdas.\n"
+"Diemžēl jūsu atrisinājumā ir kļūdas.\n"
 "\n"
-"Iestatījumos ieslēdz „Rādīt kļūdas“, lai izceltu kļūdas."
+"Iestatījumos ieslēdziet „Rādīt kļūdas“, lai tās izceltu."
 
 #: src/gui/ksudoku.cpp:106
 #, kde-format
 msgid "Congratulations! You made it in 1 second. With some tricks."
 msgid_plural "Congratulations! You made it in %1 seconds. With some tricks."
 msgstr[0] ""
-"Brīnišķīgi! Tu atrisināji mīklu %1 sekundē. Ar dažu triku palīdzību."
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 sekundē. Ar dažu triku palīdzību."
 msgstr[1] ""
-"Brīnišķīgi! Tu atrisināji mīklu %1 sekundēs. Ar dažu triku palīdzību."
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 sekundēs. Ar dažu triku palīdzību."
 msgstr[2] ""
-"Brīnišķīgi! Tu atrisināji mīklu %1 sekundēs. Ar dažu triku palīdzību."
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 sekundēs. Ar dažu triku palīdzību."
 
 #: src/gui/ksudoku.cpp:108
 #, kde-format
 msgid "Congratulations! You made it in 1 minute. With some tricks."
 msgid_plural "Congratulations! You made it in %1 minutes. With some tricks."
-msgstr[0] "Brīnišķīgi! Tu atrisināji mīklu %1 minūtē. Ar dažu triku palīdzību."
+msgstr[0] ""
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 minūtē. Ar dažu triku palīdzību."
 msgstr[1] ""
-"Brīnišķīgi! Tu atrisināji mīklu %1 minūtēs. Ar dažu triku palīdzību."
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 minūtēs. Ar dažu triku palīdzību."
 msgstr[2] ""
-"Brīnišķīgi! Tu atrisināji mīklu %1 minūtēs. Ar dažu triku palīdzību."
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 minūtēs. Ar dažu triku palīdzību."
 
 #: src/gui/ksudoku.cpp:110 src/gui/ksudoku.cpp:117 src/gui/ksudoku.cpp:124
 #, kde-format
@@ -331,53 +333,58 @@ msgstr[2] "%1 sekundēs"
 #, kde-format
 msgctxt "The two parameters are strings like '2 minutes' or '1 second'."
 msgid "Congratulations! You made it in %1 and %2. With some tricks."
-msgstr "Brīnišķīgi! Tu atrisināji mīklu %1 un %2. Ar dažu triku palīdzību."
+msgstr "Brīnišķīgi! Jūs atrisinājāt mīklu %1 un %2. Ar dažu triku palīdzību."
 
 #: src/gui/ksudoku.cpp:113
 #, kde-format
 msgid "Congratulations! You made it in 1 second. With at least 1 pause."
 msgid_plural ""
 "Congratulations! You made it in %1 seconds. With at least 1 pause."
-msgstr[0] "Brīnišķīgi! Tu atrisināji mīklu %1 sekundē. Ar vismaz vienu pauzi."
-msgstr[1] "Brīnišķīgi! Tu atrisināji mīklu %1 sekundēs. Ar vismaz vienu pauzi."
-msgstr[2] "Brīnišķīgi! Tu atrisināji mīklu %1 sekundēs. Ar vismaz vienu pauzi."
+msgstr[0] ""
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 sekundē. Ar vismaz vienu pauzi."
+msgstr[1] ""
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 sekundēs. Ar vismaz vienu pauzi."
+msgstr[2] ""
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 sekundēs. Ar vismaz vienu pauzi."
 
 #: src/gui/ksudoku.cpp:115
 #, kde-format
 msgid "Congratulations! You made it in 1 minute. With at least 1 pause."
 msgid_plural ""
 "Congratulations! You made it in %1 minutes. With at least 1 pause."
-msgstr[0] "Brīnišķīgi! Tu atrisināji mīklu %1 minūtē. Ar vismaz vienu pauzi."
-msgstr[1] "Brīnišķīgi! Tu atrisināji mīklu %1 minūtēs. Ar vismaz vienu pauzi."
-msgstr[2] "Brīnišķīgi! Tu atrisināji mīklu %1 minūtēs. Ar vismaz vienu pauzi."
+msgstr[0] "Brīnišķīgi! Jūs atrisinājāt mīklu %1 minūtē. Ar vismaz vienu pauzi."
+msgstr[1] ""
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 minūtēs. Ar vismaz vienu pauzi."
+msgstr[2] ""
+"Brīnišķīgi! Jūs atrisinājāt mīklu %1 minūtēs. Ar vismaz vienu pauzi."
 
 #: src/gui/ksudoku.cpp:117
 #, kde-format
 msgctxt "The two parameters are strings like '2 minutes' or '1 second'."
 msgid "Congratulations! You made it in %1 and %2. With at least 1 pause."
-msgstr "Brīnišķīgi! Tu atrisināji mīklu %1 un %2. Ar vismaz vienu pauzi."
+msgstr "Brīnišķīgi! Jūs atrisinājāt mīklu %1 un %2. Ar vismaz vienu pauzi."
 
 #: src/gui/ksudoku.cpp:120
 #, kde-format
 msgid "Congratulations! You made it in 1 second."
 msgid_plural "Congratulations! You made it in %1 seconds."
-msgstr[0] "Brīnišķīgi! Tu atrisināji mīklu %1 sekundē."
-msgstr[1] "Brīnišķīgi! Tu atrisināji mīklu %1 sekundēs."
-msgstr[2] "Brīnišķīgi! Tu atrisināji mīklu %1 sekundēs."
+msgstr[0] "Brīnišķīgi! Jūs atrisinājāt mīklu %1 sekundē."
+msgstr[1] "Brīnišķīgi! Jūs atrisinājāt mīklu %1 sekundēs."
+msgstr[2] "Brīnišķīgi! Jūs atrisinājāt mīklu %1 sekundēs."
 
 #: src/gui/ksudoku.cpp:122
 #, kde-format
 msgid "Congratulations! You made it in 1 minute."
 msgid_plural "Congratulations! You made it in %1 minutes."
-msgstr[0] "Brīnišķīgi! Tu atrisināji mīklu %1 minūtē."
-msgstr[1] "Brīnišķīgi! Tu atrisināji mīklu %1 minūtēs."
-msgstr[2] "Brīnišķīgi! Tu atrisināji mīklu %1 minūtēs."
+msgstr[0] "Brīnišķīgi! Jūs atrisinājāt mīklu %1 minūtē."
+msgstr[1] "Brīnišķīgi! Jūs atrisinājāt mīklu %1 minūtēs."
+msgstr[2] "Brīnišķīgi! Jūs atrisinājāt mīklu %1 minūtēs."
 
 #: src/gui/ksudoku.cpp:124
 #, kde-format
 msgctxt "The two parameters are strings like '2 minutes' or '1 second'."
 msgid "Congratulations! You made it in %1 and %2."
-msgstr "Brīnišķīgi! Tu atrisināji mīklu %1 un %2."
+msgstr "Brīnišķīgi! Jūs atrisinājāt mīklu %1 un %2."
 
 #: src/gui/ksudoku.cpp:208
 #, kde-format
@@ -474,8 +481,8 @@ msgstr ""
 "atkārtoties rindā vai kolonnā.\n"
 "\n"
 "Parasti lielāki Matemdoku ir grūtāki, kā arī grūtība palielinās ar lielākām "
-"kastēm. Mīklas izmēru varat izvēlēties „KSudoku“ iestatījumu lodziņā, bet "
-"maksimālo kastes lielumu noteikt ar „KSudoku“ grūtības līmeņa pogu."
+"kastēm. Mīklas izmēru varat izvēlēties „KSudoku“ iestatījumu dialoglodziņā, "
+"bet maksimālo kastes lielumu noteikt ar „KSudoku“ grūtības līmeņa pogu."
 
 #: src/gui/ksudoku.cpp:334
 #, kde-format
@@ -502,12 +509,12 @@ msgstr ""
 "noteikumiem. Atšķirība ir tāda, ka ir mazāk sākuma vērtību vai pavedienu (ja "
 "vispār ir). Tā vietā režģis ir klāts ar neregulāras formas kastēm.\n"
 "\n"
-"Sākuma vērtības jeb dotie ir viena izmēra lielas kastes. Lielāka izmēra "
+"Kastes ar vienas rūtiņas izmēru ir sākuma vērtības jeb dotie. Lielāka izmēra "
 "kastēm ir mērķa vērtība, bet tajās esošo skaitļu summai ir jābūt šai "
 "vērtībai. „Killer“ sudoku variantā kastē katrs cipars drīkst atkārtoties "
 "tikai vienu reizi.\n"
 "\n"
-"Parast partijas ar lielākām kastēm ir grūtākas. Maksimālo kastes izmēru "
+"Parasti partijas ar lielākām kastēm ir grūtākas. Maksimālo kastes izmēru "
 "varat iestatīt ar „KSudoku“ grūtības līmeņa pogu."
 
 #: src/gui/ksudoku.cpp:352
@@ -543,33 +550,33 @@ msgid ""
 "puzzle and make sure there is only one solution. If the check fails, you "
 "have probably made an error somewhere in one of the cages."
 msgstr ""
-"Matemdoku un „Killer“ sudoku mīklas ir pielāgojamas, apskatot pakāpeniski pa "
-"vienai kastei. Lai sāktu kasti, ar kreiso pogu nospiediet uz jebkuras tukšas "
-"šūnas vai ievadiet skaitli šūnā, kas atrodas zem kursora,vai tajā ievadiet + "
-"− ÷ vai ×. Šajā šūnā parādīsies maza kastes etiķete. Lai kasti paplašinātu "
+"Matemdoku un „Killer“ sudoku mīklas ir jāievada, strādājot ar vienu kasti "
+"vienlaikus. Lai sāktu kasti, ar kreiso pogu nospiediet uz jebkuras tukšas "
+"šūnas vai ievadiet skaitli šūnā, kas atrodas zem kursora, vai tajā ievadiet "
+"+ − ÷ vai ×. Šajā šūnā parādīsies maza kastes etiķete. Lai kasti paplašinātu "
 "jebkurā virzienā, spiediet peles kreiso taustiņu uz blakus esošās šūnas vai "
 "pārvietojiet tur kursoru un nospiediet atstarpes taustiņu.\n"
 "\n"
 "Ievadītais skaitlis ir kastes vērtība. Tas var sastāvēt no viena vai "
 "vairākiem cipariem, tostarp arī nulles. Šūnai ar izmēru viens ir jābūt "
-"viencipara skaitlim, kā tas ir klasiskā sudoku. Tas kļūst par sākuma vērību "
+"viencipara skaitlim, kā tas ir klasiskā sudoku. Tas kļūst par sākuma vērtību "
 "jeb doto.\n"
 "\n"
-"+ − ÷ un × ir operators (saskaitīt, atņemt, dalīt un reizināt. Katrā kastē, "
-"kuras izmērs ir divi vai lielāks, ir jābūt vienam šādam operatoram. „Killer“ "
-"sudoku variantā operators tiek sniegts automātiski, jo tas vienmēr ir + vai "
-"nekāds.\n"
+"+ − ÷ un × ir operators (saskaitīt, atņemt, dalīt vai reizināt). Katrā "
+"kastē, kuras izmērs ir divi vai lielāks, ir jābūt vienam šādam operatoram. "
+"„Killer“ sudoku variantā operators tiek sniegts automātiski, jo tas vienmēr "
+"ir + vai nekāds.\n"
 "\n"
-"Varat ievadīt skaitļus, operatorus un šūnas jebkādā secībā. Lai pabeigt "
-"kasti un sāktu jaunu, vienmēr spiediet „Enter“ taustiņu. Ja risinot ir "
-"sanācis kļūdīties, vienīgais, ko varat darīt, ir izdzēst visu kasti un sākt "
-"no sākuma. Spiediet ar peles labo klikšķi pašreizējā kastē vai agrākā kastē, "
-"ja vēlaties to dzēst. Jeb arī lietojiet kursoru un „Delete“ vai „Backspace“ "
+"Varat ievadīt skaitļus, operatorus un šūnas jebkādā secībā. Lai pabeigtu "
+"kasti un sāktu jaunu, vienmēr spiediet „Enter“ taustiņu. Ja esat "
+"kļūdījušies, vienīgais, ko varat darīt, ir izdzēst visu kasti un sākt no "
+"sākuma. Noklikšķiniet ar peles labo pogu pašreizējā kastē vai agrākā kastē, "
+"ja vēlaties to dzēst. Vai arī lietojiet kursoru un „Delete“ vai „Backspace“ "
 "taustiņu.\n"
 "\n"
-"Kad režģis ir piepildīts ar kastēm, spiediet Pārbaudīt, lai mīklu atrisinātu "
-"un pārliecinātos, ka pastāv tikai viens risinājums. Ja pārbaude neizdodas, "
-"tad, iespējams, kādā kastē ir kļūda."
+"Kad režģis ir piepildīts ar kastēm, spiediet pogu „Pārbaudīt“, lai mīklu "
+"atrisinātu un pārliecinātos, ka pastāv tikai viens risinājums. Ja pārbaude "
+"neizdodas, tad, iespējams, kādā kastē ir kļūda."
 
 #: src/gui/ksudoku.cpp:386
 #, kde-format
@@ -599,7 +606,7 @@ msgstr "Pārbaudīt mīklu"
 #: src/gui/ksudoku.cpp:504
 #, kde-format
 msgid "The Puzzle you entered has a unique solution and is ready to be played."
-msgstr "Ievadītajai mīklai ir unikāls risinājums un to var sākt spēlēt."
+msgstr "Ievadītajai mīklai ir unikāls risinājums, un to var sākt spēlēt."
 
 #: src/gui/ksudoku.cpp:509
 #, kde-format
@@ -607,13 +614,13 @@ msgid ""
 "The Puzzle you entered has multiple solutions. Please check that you have "
 "entered in the puzzle completely and correctly."
 msgstr ""
-"Ievadītajai mīklai ir vairāki risinājumi. Pārliecaties, ka mīklu ievadījāt "
-"pilnībā un pareizi."
+"Ievadītajai mīklai ir vairāki risinājumi. Pārliecinieties, ka mīklu "
+"ievadījāt pilnībā un pareizi."
 
 #: src/gui/ksudoku.cpp:515
 #, kde-format
 msgid "Do you wish to play the puzzle now?"
-msgstr "Vai vēlaties atrisināt mīklu?"
+msgstr "Vai vēlaties spēlēt šo mīklu tagad?"
 
 #: src/gui/ksudoku.cpp:516
 #, kde-format
@@ -684,7 +691,7 @@ msgstr "Diagonāla"
 #, kde-format
 msgctxt "Symmetry of layout of clues"
 msgid "Central"
-msgstr "Centrā"
+msgstr "Centrālā"
 
 #: src/gui/ksudoku.cpp:618
 #, kde-format
@@ -719,7 +726,7 @@ msgstr "Bez simetrijas"
 #, kde-format
 msgctxt "@action"
 msgid "Elapsed Time:"
-msgstr "Pavadītais laiks"
+msgstr "Pavadītais laiks:"
 
 #: src/gui/ksudoku.cpp:739 src/gui/ksudoku.cpp:802
 #, kde-format
@@ -747,7 +754,7 @@ msgstr "Jauna spēle"
 #: src/gui/ksudoku.cpp:773
 #, kde-format
 msgid "Do you really want to restart this game?"
-msgstr "Vai tiešām vēlaties beigt šo spēli, lai sāktu jaunu?"
+msgstr "Vai tiešām vēlaties sākt šo spēli no jauna?"
 
 #: src/gui/ksudoku.cpp:774
 #, kde-format
@@ -861,7 +868,7 @@ msgid ""
 "sets the correct choice."
 msgstr ""
 "„Killer“ sudoku variantā operators vienmēr ir + vai nekāds. „KSudoku“ "
-"automātiski iestatīts pareizo izvēli."
+"automātiski iestata pareizo izvēli."
 
 #: src/gui/ksudokugame.cpp:377
 #, kde-format
@@ -887,8 +894,7 @@ msgstr "Kļūda kastē"
 msgid ""
 "The cell you have selected is not next to any cell in the cage you are "
 "creating."
-msgstr ""
-"Atlasītā šūna neatrodas blakus citai šūnai, kas atrastos veidojamajā kastē."
+msgstr "Atlasītā šūna neatrodas blakus nevienai veidojamās kastes šūnai."
 
 #: src/gui/ksudokugame.cpp:478
 #, kde-format
@@ -1089,7 +1095,7 @@ msgstr "Pārvietot pa labi"
 #, kde-format
 msgctxt "@action"
 msgid "Clear Cell"
-msgstr "Notīrīt lauku"
+msgstr "Notīrīt šūnu"
 
 #: src/gui/welcomescreen.cpp:133
 #, kde-format
@@ -1114,7 +1120,7 @@ msgstr "Nevar sākt mīklu"
 #, kde-format
 msgid ""
 "Unable to create an empty puzzle of the chosen variant; please try another."
-msgstr "Nevar izveidot tukšu noteiktā varianta mīklu. Mēģiniet citu."
+msgstr "Nevar izveidot tukšu izvēlētā varianta mīklu. Mēģiniet citu."
 
 #: src/gui/welcomescreen.cpp:169
 #, kde-format
@@ -1154,7 +1160,8 @@ msgstr "Ģenerēt mīklu"
 #, kde-format
 msgid "Attempts to generate a puzzle failed after about 200 tries. Try again?"
 msgstr ""
-"Mīklas ģenerēšana nav izdevusies pēc 200 mēģinājumiem. Mēģināt vēlreiz?"
+"Mīklas ģenerēšana nav izdevusies pēc aptuveni 200 mēģinājumiem. Mēģināt "
+"vēlreiz?"
 
 #: src/logic/puzzle.cpp:88
 #, kde-format
@@ -1188,12 +1195,12 @@ msgstr "KSudoku"
 #: src/main.cpp:50
 #, kde-format
 msgid "KSudoku - Sudokus and more"
-msgstr "„KSudoku“ — Sudoku un vairāk"
+msgstr "„KSudoku“ — sudoku un ne tikai"
 
 #: src/main.cpp:52
 #, kde-format
 msgid "(c) 2005-2007 The KSudoku Authors"
-msgstr "(c) 2005—2007 „KSudoku“ autori"
+msgstr "(c) 2005–2007 „KSudoku“ autori"
 
 #: src/main.cpp:54
 #, kde-format
@@ -1233,12 +1240,12 @@ msgstr "Mick Kappenburg"
 #: src/main.cpp:57
 #, kde-format
 msgid "Printing and export of 0.4"
-msgstr "Drukāšana un eksportēšana no 0.4"
+msgstr "Drukāšana un eksportēšana versijā 0.4"
 
 #: src/main.cpp:58
 #, kde-format
 msgid "Thanks to NeHe for OpenGL tutorials"
-msgstr "Paldies NeHe par „OpenGL“ konsultācijām"
+msgstr "Paldies NeHe par „OpenGL“ pamācībām"
 
 #: src/main.cpp:59
 #, kde-format
