@@ -5,13 +5,13 @@
 # Muhammet Kara <muhammetk@gmail.com>, 2008.
 # obsoleteman <tulliana@gmail.com>, 2008-2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2013.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-23 00:59+0000\n"
-"PO-Revision-Date: 2026-05-02 19:54+0300\n"
+"PO-Revision-Date: 2026-12-29 23:23+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -94,13 +94,13 @@ msgstr ""
 #: src/gui/configgame.ui:20
 #, kde-format
 msgid "When printing, try to fit more than one puzzle on a page"
-msgstr "Yazarken bir sayfaya birden fazla bulmaca sığdırmaya çalış"
+msgstr "Yazdırırken bir sayfaya birden çok bulmaca sığdırmaya çalış"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ShowHighlights)
 #: src/gui/configgame.ui:43
 #, kde-format
 msgid "Highlight the row, column and block that contain the selected cell"
-msgstr "Seçilen hücreleri içeren satır, sütun ve bloğu işaretle"
+msgstr "Seçili hücreyi içeren satırı, sütunu ve bloku vurgula"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_ShowHighlights)
 #: src/gui/configgame.ui:46
@@ -109,14 +109,14 @@ msgid ""
 "Highlight the row, column and block that contain the selected cell. Blocks "
 "may be square or irregular (as in jigsaw-type or XSudoku puzzles)."
 msgstr ""
-"Seçilen hücreyi içeren satır, sütun ve bloğu vurgula. Bloklar kare veya "
+"Seçilen hücreyi içeren satır, sütunu ve bloku vurgula. Bloklar kare veya "
 "düzensiz olabilir (jigsaw türünde veya XSudoku bulmacalarında olduğu gibi)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowHighlights)
 #: src/gui/configgame.ui:49
 #, kde-format
 msgid "Show highlights in 2-D puzzles"
-msgstr "2B bulmacada vurguları göster"
+msgstr "2B bulmacalarda vurguları göster"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_HighlightSameValues)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_HighlightSameValues)
@@ -141,8 +141,7 @@ msgstr ""
 #: src/gui/configgame.ui:69 src/gui/configgame.ui:72
 #, kde-format
 msgid "Highlight in red any cells whose values break the Sudoku rules."
-msgstr ""
-"Sudoku kurallarını uymayan değerlerin olduğu hücreleri kırmızı ile vurgula."
+msgstr "Değerleri Sudoku kurallarına uymayan hücreleri kırmızıyla vurgulayın."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowErrors)
 #: src/gui/configgame.ui:75
@@ -155,13 +154,13 @@ msgstr "Hataları göster"
 #: src/gui/configgame.ui:82 src/gui/configgame.ui:85
 #, kde-format
 msgid "Highlight the planes (blocks) that contain the selected cell."
-msgstr "Seçilen hücreyi içeren kanatları (blokları) vurgula."
+msgstr "Seçili hücreyi içeren düzlemleri (blokları) vurgulayın."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowHighlights3D)
 #: src/gui/configgame.ui:88
 #, kde-format
 msgid "Show highlights in 3-D puzzles"
-msgstr "3B bulmacada vurguları göster"
+msgstr "3B bulmacalarda vurguları göster"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/gui/configgame.ui:150
@@ -183,13 +182,13 @@ msgstr "Yalnızca 3B Bulmacalar için Ayarlar"
 #: src/gui/configgame.ui:241 src/gui/configgame.ui:244
 #, kde-format
 msgid "Set the relative size of 3-D cells and the spaces between them."
-msgstr "3B hücrelerin göreceli boyutunu ve aralarındaki boşlukları ayarla."
+msgstr "3B hücrelerin göreceli boyutunu ve aralarındaki boşlukları ayarlayın."
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/gui/configgame.ui:247
 #, kde-format
 msgid "Overall size of 3-D cells"
-msgstr "3B hücrelerin tam boyutu"
+msgstr "3B hücrelerin genel boyutu"
 
 #. i18n: ectx: property (toolTip), widget (QSlider, kcfg_SelectionSize3D)
 #. i18n: ectx: property (whatsThis), widget (QSlider, kcfg_SelectionSize3D)
@@ -251,7 +250,7 @@ msgstr ""
 #: src/gui/configgame.ui:445
 #, kde-format
 msgid "Size of 3-D cells outside the selected volume"
-msgstr "Seçilen kümelerin dışında 3B hücrelerin boyutları"
+msgstr "Seçili hacmin dışındaki 3B hücrelerin boyutu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_DarkenOuterCells3D)
 #: src/gui/configgame.ui:459
@@ -259,14 +258,13 @@ msgstr "Seçilen kümelerin dışında 3B hücrelerin boyutları"
 msgid ""
 "Darken cells if they are not in an NxNxN cube that contains the selected "
 "cell."
-msgstr ""
-"Seçilen hücreyi içeren N × N × N küpünde değillerse hücreleri karartın."
+msgstr "Seçilen hücreyi içeren N × N × N küpünde değillerse hücreleri karart"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DarkenOuterCells3D)
 #: src/gui/configgame.ui:465
 #, kde-format
 msgid "Darken 3-D cells outside the selected volume"
-msgstr "Seçilen kümelerin dışında 3B hücreleri karart"
+msgstr "Seçili hacmin dışındaki 3B hücreleri karart"
 
 #: src/gui/gamevariants.cpp:281 src/gui/gamevariants.cpp:338
 #, kde-format
@@ -586,7 +584,7 @@ msgstr "Bulmacayı Denetle"
 #: src/gui/ksudoku.cpp:504
 #, kde-format
 msgid "The Puzzle you entered has a unique solution and is ready to be played."
-msgstr "Girdiğiniz Bulmacanın özgün bir çözümü var ve oynanmaya hazır."
+msgstr "Girdiğiniz bulmacanın tek bir çözümü var ve oynanmaya hazır."
 
 #: src/gui/ksudoku.cpp:509
 #, kde-format
@@ -606,7 +604,7 @@ msgstr "Bulmacayı şimdi oynamak ister misiniz?"
 #, kde-format
 msgctxt "@title:window"
 msgid "Play Puzzle"
-msgstr "Bulmaca Çöz"
+msgstr "Bulmacayı Oyna"
 
 #: src/gui/ksudoku.cpp:517
 #, kde-format
@@ -683,7 +681,7 @@ msgstr "Sol–Sağ"
 #, kde-format
 msgctxt "Symmetry of layout of clues"
 msgid "Spiral"
-msgstr "Kıvrılma"
+msgstr "Sarmal"
 
 #: src/gui/ksudoku.cpp:620
 #, kde-format
@@ -695,7 +693,7 @@ msgstr "Dört Yönlü"
 #, kde-format
 msgctxt "Symmetry of layout of clues"
 msgid "Random Choice"
-msgstr "Rasgele Seçim"
+msgstr "Rastgele Seçim"
 
 #: src/gui/ksudoku.cpp:622
 #, kde-format
@@ -951,7 +949,7 @@ msgstr "&Oyun"
 #: src/gui/ksudokuui.rc:24
 #, kde-format
 msgid "&Move"
-msgstr "&Taşı"
+msgstr "&Hamle"
 
 #. i18n: ectx: Menu (help)
 #: src/gui/ksudokuui.rc:39
@@ -1132,7 +1130,7 @@ msgstr "Yeni Al"
 #: src/gui/welcomescreen.ui:48
 #, kde-format
 msgid "Enter In A Puzzle"
-msgstr "Bir Bulmacaya Gir"
+msgstr "Bir Bulmaca Gir"
 
 #. i18n: ectx: property (text), widget (QPushButton, puzzleGeneratorButton)
 #: src/gui/welcomescreen.ui:55
